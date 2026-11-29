@@ -4,15 +4,12 @@ export class LoginPage extends BasePage {
   /** @param {import('@playwright/test').Page} page */
   constructor(page) {
     super(page, '/');
-
-    // Locators (SauceDemo exposes data-test attributes)
-    this.usernameInput = this.byTestId('username');
-    this.passwordInput = this.byTestId('password');
-    this.loginButton = this.byTestId('login-button');
-    this.errorMessage = this.byTestId('error');
+    this.usernameInput = page.getByTestId('username');
+    this.passwordInput = page.getByTestId('password');
+    this.loginButton = page.getByTestId('login-button');
+    this.errorMessage = page.getByTestId('error');
   }
 
-  /** Types credentials and submits. */
   async login(username, password) {
     await this.usernameInput.fill(username);
     await this.passwordInput.fill(password);
