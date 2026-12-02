@@ -165,7 +165,10 @@ test.describe('Cart', () => {
       await page.getByTestId('continue').click();
       await page.getByTestId('finish').click();
 
-      await expect(page.getByTestId('complete-header')).toBeHidden();
+      // Expected business behavior: order completion should be blocked
+  await expect(page).not.toHaveURL(/checkout-complete\.html/);
+
+      //await expect(page.getByTestId('complete-header')).toBeHidden();
     });
   });
 });
