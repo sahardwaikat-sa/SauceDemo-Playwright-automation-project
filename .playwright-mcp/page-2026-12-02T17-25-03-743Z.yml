@@ -1,0 +1,49 @@
+- generic [ref=f1e166]:
+  - generic [ref=f1e167]:
+    - banner [ref=f1e168]:
+      - generic [ref=f1e169]:
+        - generic [ref=f1e170]:
+          - button "Open Menu" [ref=f1e171] [cursor=pointer]
+          - img "Open Menu" [ref=f1e172]
+        - generic [ref=f1e173]: Swag Labs
+        - button "Cart, 2 items" [ref=f1e176]:
+          - generic [ref=f1e177]: "2"
+      - generic [ref=f1e178]: Your Cart
+    - main [ref=f1e180]:
+      - generic [ref=f1e181]:
+        - generic [ref=f1e182]:
+          - generic [ref=f1e183]: QTY
+          - generic [ref=f1e184]: Description
+          - generic [ref=f1e185]:
+            - generic [ref=f1e186]: "1"
+            - generic [ref=f1e187]:
+              - button "View details for Sauce Labs Backpack" [ref=f1e188] [cursor=pointer]:
+                - generic [ref=f1e189]: Sauce Labs Backpack
+              - generic [ref=f1e190]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+              - generic [ref=f1e191]:
+                - generic [ref=f1e192]: $29.99
+                - button "Remove" [ref=f1e193] [cursor=pointer]
+          - generic [ref=f1e194]:
+            - generic [ref=f1e195]: "1"
+            - generic [ref=f1e196]:
+              - button "View details for Sauce Labs Bolt T-Shirt" [ref=f1e197] [cursor=pointer]:
+                - generic [ref=f1e198]: Sauce Labs Bolt T-Shirt
+              - generic [ref=f1e199]: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+              - generic [ref=f1e200]:
+                - generic [ref=f1e201]: $15.99
+                - button "Remove" [ref=f1e202] [cursor=pointer]
+        - generic [ref=f1e203]:
+          - button "Continue Shopping" [ref=f1e204] [cursor=pointer]
+          - button "Checkout" [ref=f1e205] [cursor=pointer]
+  - contentinfo [ref=f1e206]:
+    - list [ref=f1e207]:
+      - listitem [ref=f1e208]:
+        - link "X" [ref=f1e209] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=f1e210]:
+        - link "Facebook" [ref=f1e211] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=f1e212]:
+        - link "LinkedIn" [ref=f1e213] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=f1e214]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

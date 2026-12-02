@@ -1,0 +1,54 @@
+- generic [ref=f1e263]:
+  - generic [ref=f1e264]:
+    - banner [ref=f1e265]:
+      - generic [ref=f1e266]:
+        - generic [ref=f1e267]:
+          - button "Open Menu" [ref=f1e268] [cursor=pointer]
+          - img "Open Menu" [ref=f1e269]
+        - generic [ref=f1e270]: Swag Labs
+        - button "Cart, 2 items" [ref=f1e273]:
+          - generic [ref=f1e274]: "2"
+      - generic [ref=f1e275]: "Checkout: Overview"
+    - main [ref=f1e277]:
+      - generic [ref=f1e278]:
+        - generic [ref=f1e279]:
+          - generic [ref=f1e280]: QTY
+          - generic [ref=f1e281]: Description
+          - generic [ref=f1e282]:
+            - generic [ref=f1e283]: "1"
+            - generic [ref=f1e284]:
+              - button "View details for Sauce Labs Backpack" [ref=f1e285] [cursor=pointer]:
+                - generic [ref=f1e286]: Sauce Labs Backpack
+              - generic [ref=f1e287]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+              - generic [ref=f1e288]: $29.99
+          - generic [ref=f1e290]:
+            - generic [ref=f1e291]: "1"
+            - generic [ref=f1e292]:
+              - button "View details for Sauce Labs Bolt T-Shirt" [ref=f1e293] [cursor=pointer]:
+                - generic [ref=f1e294]: Sauce Labs Bolt T-Shirt
+              - generic [ref=f1e295]: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+              - generic [ref=f1e296]: $15.99
+        - generic [ref=f1e298]:
+          - generic [ref=f1e299]: "Payment Information:"
+          - generic [ref=f1e300]: "SauceCard #31337"
+          - generic [ref=f1e301]: "Shipping Information:"
+          - generic [ref=f1e302]: Free Pony Express Delivery!
+          - generic [ref=f1e303]: Price Total
+          - generic [ref=f1e304]: "Item total: $45.98"
+          - generic [ref=f1e305]: "Tax: $3.68"
+          - generic [ref=f1e306]: "Total: $49.66"
+          - generic [ref=f1e307]:
+            - button "Cancel" [ref=f1e308] [cursor=pointer]
+            - button "Finish" [ref=f1e309] [cursor=pointer]
+  - contentinfo [ref=f1e310]:
+    - list [ref=f1e311]:
+      - listitem [ref=f1e312]:
+        - link "X" [ref=f1e313] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=f1e314]:
+        - link "Facebook" [ref=f1e315] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=f1e316]:
+        - link "LinkedIn" [ref=f1e317] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=f1e318]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
