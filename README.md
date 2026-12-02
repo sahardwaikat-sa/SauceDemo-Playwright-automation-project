@@ -23,6 +23,8 @@ End-to-end test automation for [SauceDemo](https://www.saucedemo.com) built with
 - [Troubleshooting](#troubleshooting)
 - [Tooling for AI-Assisted Test Development](#tooling-for-ai-assisted-test-development)
 - [License](#license)
+-  [Agentic Testing (Playwright Agents)](#agentic-testing-playwright-agents)
+- [CI/CD Integration (GitHub Actions)](#cicd-integration-github-actions)
 
 ---
 
@@ -365,7 +367,20 @@ The repository includes tooling for generating and maintaining tests with Playwr
 - `tests/seed.spec.js` — baseline scenario used by generated tests
 
 ---
+## Agentic Testing (Playwright Agents)
 
+This framework integrates **Playwright AI Test Agents** (`Planner`, `Generator`, and `Healer`) via MCP to accelerate test authoring and self-healing maintenance:
+
+- **Planner (`playwright-test-planner`):** Explores live application flows using the authenticated seed test (`tests/seed.spec.js`) and generates structured Markdown test plans under `specs/`.
+- **Generator (`playwright-test-generator`):** Converts approved Markdown test plans into executable Playwright specs using `data-test` locators and framework conventions.
+- **Healer (`playwright-test-healer`):** Diagnoses test failures, repairs broken selectors or timing issues automatically, and preserves intentional known-bug markers (`test.fail()`).
+
+### Quick Start with Agents
+
+```bash
+# Initialize Playwright agents for VS Code
+npx playwright init-agents --loop=vscode
+---
 ## License
 
 ISC
