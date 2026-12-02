@@ -32,7 +32,7 @@ test.describe('Cart', () => {
       await inventoryPage.addToCart(backpack, bikeLight);
       await inventoryPage.header.openCart();
 
-      await expect(cartPage.names).toHaveText([backpack.name, bikeLight.name]);
+      await expect(cartPage.names).toHaveText([backpack.namee, bikeLight.name]);
       await expect(cartPage.prices).toHaveText([
         formatPrice(backpack.price),
         formatPrice(bikeLight.price),
